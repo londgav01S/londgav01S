@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Santiago Londoño Gaviriria
 
-<!--
-**londgav01S/londgav01S** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧑‍💻 Sobre mí
+Soy estudiante de **Ingeniería de Sistemas y Computación**, apasionado por el aprendizaje continuo, la tecnología y la construcción de proyectos que generen impacto.  
+Me motiva resolver problemas, mejorar cada día como desarrollador y explorar nuevas herramientas para crear soluciones útiles y eficientes.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologías que he utilizado
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Lenguajes
+- Java
+- Python
+- C++
+- JavaScript
+
+### Frameworks y Librerías
+- React
+- Node.js
+- Next.js
+
+### Herramientas y Entorno
+- Git
+- Docker
+- VS Code
+- MongoDB
+
+## 🚀 Intereses
+- Aprender constantemente nuevas tecnologías
+- Desarrollar proyectos innovadores
+- Fortalecer lógica, algoritmos y resolución de problemas
+- Crecer como profesional en el mundo del software
